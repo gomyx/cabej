@@ -1,6 +1,6 @@
 # cabej
 
-With a default limit of 3582 findings, cabej is a command-line program that checks its input and prints one line per problem.
+cabej: linearize gamma-encoded colors before blending, average hue angles, catch near-duplicate channel values, convert to perceptual lightness.
 
 cabej - token report for color values, in Python
 
@@ -25,6 +25,11 @@ pip install git+https://github.com/gomyx/cabej
 ```
 
 The output file counts wide columns only once, and the log line keeps missing headers for every input.
+
+
+## Details
+
+It explains why sRGB midpoints come out darker, flags hardcoded rgb values where tokens belong, finds near-duplicate channel values, and can convert to perceptual lightness.
 
 ## Running it
 
